@@ -4,7 +4,8 @@
 
 **Usage**
 * [CLI]
-
-[home]: https://github.com/abrignoni/iLEAPP/wiki/
-[reqs]: https://github.com/abrignoni/iLEAPP/wiki/Prerequisites
-[CLI]: https://github.com/abrignoni/iLEAPP/wiki/Terminal-Command-Line
+* [MQTT]
+[home]: https://github.com/nutechsoftware/AlarmDecoder-IoT/wiki/
+[reqs]: https://github.com/nutechsoftware/AlarmDecoder-IoT/wiki/Prerequisites
+[CLI]: https://github.com/nutechsoftware/AlarmDecoder-IoT/wiki/Terminal-Command-Line
+[MQTT]: https://github.com/nutechsoftware/AlarmDecoder-IoT/wiki/MQTT
