@@ -9,5 +9,6 @@ Before the AD2IoT can be used some basic configuration is required.
   - <img src="images/cli-configure-initial.gif" width="480">
 
     - For DSC PowerSeries Use the partition # from 1-8.
-    - For Ademco Vista use the keypad address # 1-31 assigned. The address must not be used by any other keypads and must be enabled in the panel programming menus.
+    - For Ademco Vista use the keypad address # 1-31.
+      - The address must not be used by any other keypads and must be enabled in the panel programming menus.
 - Configure alarm panel user codes.
