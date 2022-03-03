@@ -1,5 +1,5 @@
 Before the AD2IoT can be used some basic configuration is required.
-- Set the source of the AlarmDecoder protocol stream must be configured. Two options are available. Hard wired TTL device such as an AD2pHat or a remote attached AD2* device connected to the network using the ser2sock service or similar service.
+- The source of the AlarmDecoder protocol stream must be configured. Two options are available. Hard wired TTL device such as an AD2pHat or a remote attached AD2* device connected to the network using the ser2sock service or similar service.
   - ESP32 GPIO TTL Serial connection to AD2pHat board such as with the AD2IoT Appliance that uses GPIO4 and GPIO36.
     - ```ad2source COM 4:36```
   - ser2sock local network attached AD2* device.
