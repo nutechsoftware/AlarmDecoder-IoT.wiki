@@ -4,8 +4,8 @@
   - Enable and configure the MQTT component using the [[CLI]]
   <img src="images/cli-configure-mqtt.gif" width="480">
 
-- Example tree of connected device.
-<img src="images/mqtt-explorer-typical.png" width="640">
+  - Example tree of connected device.
+  <img src="images/mqtt-explorer-typical.png" width="640">
 
 - Implementation notes:
   - Each client connects under the root topic of ```ad2iot``` with a sub topic level of the devices UUID.
