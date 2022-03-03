@@ -1,4 +1,4 @@
-Before the AD2IoT can be used some initial configuration is required.
+Before the AD2IoT firmware can be used some initial configuration is required.
 - Configure communication with an AlarmDecoder device using one one of the following options.
   - Direct connected TTL device such as an AD2pHat.
     - ESP32 GPIO TTL Serial connection to AD2pHat board such as with the AD2IoT Appliance that uses GPIO4 and GPIO36.
