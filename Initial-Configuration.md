@@ -8,7 +8,6 @@ Before the AD2IoT can be used some basic configuration is required.
   - ```vpart 0 18 2,3,4,5,6,24,25,26```
   - <img src="images/cli-configure-initial.gif" width="480">
 
-    - The address must be enabled on the panel or the virtual partition will not be valid.
-    - For DSC the address syntax is PARTITION+SLOT. `11` is Partition #1 Slot #1.
-    - For Ademco mode the device address 1-31 is needed.
+    - For DSC PowerSeries Use the partition # from 1-8.
+    - For Ademco Vista use the keypad address # 1-31 assigned. The address must not be used by any other keypads and must be enabled in the panel programming menus.
 - Configure alarm panel user codes.
