@@ -4,7 +4,7 @@
   - Enable and configure the MQTT component using the [[CLI|Terminal Command Line]]
   <img src="images/cli-configure-mqtt.gif" width="480">
 
-  - Example tree of connected device.
+  - Example topic tree of connected device.
   <img src="images/mqtt-explorer-typical.png" width="640">
 
 - Implementation notes:
