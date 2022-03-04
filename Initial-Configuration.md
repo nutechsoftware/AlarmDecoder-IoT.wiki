@@ -10,7 +10,7 @@ Before the AD2IoT firmware can be used some initial configuration is required.
   - ```vpart 0 18 2,3,4,5,6,24,25,26```
   - <img src="images/cli-configure-initial.gif" width="480">
 
-    - For DSC PowerSeries Use the partition # from 1-8.
-    - For Ademco Vista use the keypad address # 1-31.
+    - For DSC PowerSeries use the partition number 1-8.
+    - For Ademco Vista use the keypad address 1-31.
       - The address must not be used by any other keypads and must be enabled in the panel programming menus.
 - Configure alarm panel user codes.
